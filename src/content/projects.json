@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "wifi-ap-planner",
+    "title": "Wi‑Fi Signal Prediction & Automatic AP Placement",
+    "period": "Jun 2025 – Present",
+    "summary": "Python‑backed optimizer using propagation models (FRT, COST 231, VPLEE) and Genetic Algorithms/Differential Evolution. Coverage Maps and heatmap visualization.",
+    "tech": ["Python", "React", "Optimization", "MOGA", "Supervised Learning"],
+    "links": {
+      "github": "https://github.com/AadarshMishraa/Wifi-Signal-Prediction-and-Automatic-AP-Placement.git"
+    },
+    "thumb": "/images/projects/wifi-ap.jpg"
+  },
+  {
+    "slug": "humble-walking-crm",
+    "title": "CRM Dashboard — Humble Walking",
+    "period": "Jun 2025",
+    "summary": "MERN CRM for study‑abroad onboarding, lead mgmt, RBAC auth, scheduling, in‑app messaging, university/course DB.",
+    "tech": ["MongoDB", "Express", "React", "Node"],
+    "links": {
+      "github": "https://github.com/aadarshmishraa"
+    },
+    "thumb": "/images/projects/hw-crm.jpg"
+  }
+]

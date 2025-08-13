@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium Portfolio Design System - OHZI Inspired */
+
+@layer base {
+  :root {
+    /* Dark cosmic foundation */
+    --background: 215 28% 7%;
+    --foreground: 0 0% 98%;
+
+    /* Card surfaces with subtle depth */
+    --card: 215 25% 9%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 215 25% 9%;
+    --popover-foreground: 0 0% 95%;
+
+    /* Premium accent system */
+    --primary: 195 91% 68%; /* Cyan glow */
+    --primary-foreground: 215 28% 7%;
+    --primary-glow: 195 91% 78%;
+
+    --secondary: 280 55% 48%; /* Purple depth */
+    --secondary-foreground: 0 0% 98%;
+    --secondary-glow: 280 55% 58%;
+
+    --muted: 215 20% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 45 93% 58%; /* Gold highlight */
+    --accent-foreground: 215 28% 7%;
+    --accent-glow: 45 93% 68%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 215 20% 18%;
+    --input: 215 20% 18%;
+    --ring: 195 91% 68%;
+
+    --radius: 0.75rem;
+
+    /* Premium gradients */
+    --gradient-cosmic: linear-gradient(135deg, hsl(215 28% 7%) 0%, hsl(215 35% 12%) 50%, hsl(280 30% 15%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary-glow)) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(var(--secondary)) 0%, hsl(var(--secondary-glow)) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(var(--accent)) 0%, hsl(var(--accent-glow)) 100%);
+    --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+
+    /* Premium shadows */
+    --shadow-glow: 0 0 60px hsl(var(--primary) / 0.2);
+    --shadow-accent-glow: 0 0 40px hsl(var(--accent) / 0.3);
+    --shadow-depth: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+    --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+    /* Smooth transitions */
+    --transition-smooth: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    --transition-spring: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    /* Typography scale */
+    --font-hero: 'Inter', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* Light mode - subtle adjustments */
+  .light {
+    --background: 0 0% 98%;
+    --foreground: 215 25% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --border: 0 0% 90%;
+    --shadow-glow: 0 0 60px hsl(var(--primary) / 0.1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    overflow-x: hidden;
+  }
+
+  html {
+    font-size: 18px; /* increased base size by 2px for larger text overall */
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Glass morphism effects */
+  .glass-surface {
+    @apply bg-gradient-to-br from-white/5 to-white/[0.01] backdrop-blur-md border border-white/10;
+    box-shadow: var(--shadow-glass);
+  }
+
+  .glass-button {
+    @apply glass-surface px-6 py-3 rounded-lg transition-all duration-300 hover:from-white/10 hover:to-white/[0.02] hover:border-white/20;
+  }
+
+  /* Premium glow effects */
+  .glow-primary {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .glow-accent {
+    box-shadow: var(--shadow-accent-glow);
+  }
+
+  /* Cinematic text effects */
+  .text-hero {
+    @apply text-6xl md:text-8xl font-bold tracking-tight;
+    background: linear-gradient(135deg, hsl(var(--foreground)) 0%, hsl(var(--primary)) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-subtitle {
+    @apply text-xl md:text-2xl text-muted-foreground font-light tracking-wide;
+  }
+
+  /* Hover animations */
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl;
+  }
+
+  .hover-glow {
+    @apply transition-all duration-300 hover:glow-primary;
+  }
+}

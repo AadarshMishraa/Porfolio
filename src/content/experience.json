@@ -1,0 +1,20 @@
+[
+  {
+    "role": "Backend Lead",
+    "company": "Humble Walking",
+    "period": "Jun 2025 – Present",
+    "bullets": [
+      "Built MERN site for the startup; owned DB, auth, deployment"
+    ]
+  },
+  {
+    "role": "Software Developer Intern",
+    "company": "Jio Private Limited",
+    "period": "Jun 2025 – Jul 2025",
+    "bullets": [
+      "Full‑stack Wi‑Fi AP placement tool using propagation models",
+      "GA + Differential Evolution for AP count/placement",
+      "React canvas tools for floor plans/materials; heatmaps"
+    ]
+  }
+]

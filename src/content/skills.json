@@ -1,0 +1,8 @@
+{
+  "Programming": ["Python (Flask)", "Java", "C++", "Kotlin"],
+  "Web": ["HTML", "CSS", "JavaScript", "MERN Stack", "Responsive Design"],
+  "Databases": ["SQL"],
+  "Mobile": ["Android"],
+  "Tools": ["Git", "GitHub", "REST", "Postman"],
+  "Other": ["Version Control", "Debugging", "API Testing"]
+}
